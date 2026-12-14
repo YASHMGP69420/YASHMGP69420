@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero-banner.svg" width="100%" alt="Yashaswee Mishra - Full Stack and Mobile Engineer"/>
+<img src="./assets/hero-studio.svg" width="100%" alt="Yashaswee Mishra - Full Stack and Mobile Engineer"/>
 
 <br/>
 
@@ -16,21 +16,21 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <a href="https://online-post-project.vercel.app">
-        <img src="./assets/project-threadit.svg" width="100%" alt="Threadit"/>
+        <img src="./assets/card-threadit.svg" width="100%" alt="Threadit"/>
       </a>
       <br/>
       <sub><a href="https://online-post-project.vercel.app">Live demo</a> · <a href="https://github.com/YASHMGP69420/Online_post_project">Repository</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://github.com/YASHMGP69420/TaskFlow-GS-">
-        <img src="./assets/project-taskflow.svg" width="100%" alt="TaskFlow"/>
+        <img src="./assets/card-taskflow.svg" width="100%" alt="TaskFlow"/>
       </a>
       <br/>
       <sub><a href="https://github.com/YASHMGP69420/TaskFlow-GS-">Repository</a></sub>
     </td>
     <td width="33%" align="center" valign="top">
       <a href="https://last-mile-delivery-optimization.vercel.app">
-        <img src="./assets/project-lastmile.svg" width="100%" alt="Last-Mile Delivery Optimization"/>
+        <img src="./assets/card-lastmile.svg" width="100%" alt="Last-Mile Delivery Optimization"/>
       </a>
       <br/>
       <sub><a href="https://last-mile-delivery-optimization.vercel.app">Live demo</a> · <a href="https://github.com/YASHMGP69420/Last-Mile-Delivery-Optimization">Repository</a></sub>

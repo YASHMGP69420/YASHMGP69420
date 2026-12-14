@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 205" width="100%" height="100%" role="img" aria-label="TaskFlow - Cross-Platform Task &amp; Notes App">
+  <defs>
+    <linearGradient id="tfBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+      .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="478" height="203" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
+  <rect x="1" y="1" width="478" height="5" rx="3" fill="url(#tfBar)"/>
+
+  <!-- Header Row -->
+  <text x="22" y="40" fill="#F0F6FC" font-size="20" font-weight="700" class="sans">📱 TaskFlow</text>
+  <rect x="352" y="21" width="106" height="24" rx="12" fill="#38BDF8" fill-opacity="0.14" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+  <text x="405" y="37" text-anchor="middle" fill="#7DD3FC" font-size="11" font-weight="600" class="mono">MOBILE APP</text>
+
+  <!-- Description -->
+  <text x="22" y="72" fill="#C9D1D9" font-size="13.5" class="sans">Cross-platform React Native notes &amp; task manager</text>
+  <text x="22" y="92" fill="#C9D1D9" font-size="13.5" class="sans">built with TypeScript for fast daily productivity.</text>
+
+  <!-- Repo path -->
+  <text x="22" y="122" fill="#8B949E" font-size="12" class="mono">↗ YASHMGP69420/TaskFlow-GS-</text>
+
+  <!-- Tech Pills -->
+  <g transform="translate(22, 142)">
+    <rect x="0" y="0" width="104" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="52" y="16" text-anchor="middle" fill="#79C0FF" font-size="11" class="mono">React Native</text>
+
+    <rect x="112" y="0" width="92" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="158" y="16" text-anchor="middle" fill="#3178C6" font-size="11" class="mono">TypeScript</text>
+
+    <rect x="212" y="0" width="56" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="240" y="16" text-anchor="middle" fill="#C9D1D9" font-size="11" class="mono">Expo</text>
+
+    <rect x="276" y="0" width="76" height="24" rx="6" fill="#161B22" stroke="#30363D"/>
+    <text x="314" y="16" text-anchor="middle" fill="#D2A8FF" font-size="11" class="mono">iOS/Andr</text>
+  </g>
+</svg>

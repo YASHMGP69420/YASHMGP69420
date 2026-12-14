@@ -1,80 +1,60 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 245" width="100%" height="100%" role="img" aria-label="Profile Bento: Engineering Focus and Music Side Quests">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 228" width="100%" height="100%" role="img" aria-label="Engineering Focus and Off-Duty">
   <defs>
     <style>
-      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, Menlo, Consolas, monospace; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, Menlo, Consolas, monospace; }
       .sans { font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .eq1 { animation: eqAnim1 0.9s ease-in-out infinite alternate; transform-origin: bottom; }
-      .eq2 { animation: eqAnim2 0.7s ease-in-out infinite alternate; transform-origin: bottom; }
-      .eq3 { animation: eqAnim3 1.1s ease-in-out infinite alternate; transform-origin: bottom; }
-      .eq4 { animation: eqAnim2 0.85s ease-in-out infinite alternate-reverse; transform-origin: bottom; }
-      @keyframes eqAnim1 { from { transform: scaleY(0.35); } to { transform: scaleY(1); } }
-      @keyframes eqAnim2 { from { transform: scaleY(0.95); } to { transform: scaleY(0.3); } }
-      @keyframes eqAnim3 { from { transform: scaleY(0.45); } to { transform: scaleY(0.95); } }
     </style>
   </defs>
 
   <!-- Left Card: Engineering Focus -->
   <g transform="translate(0, 0)">
-    <rect x="1" y="1" width="584" height="243" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
-    <rect x="1" y="1" width="584" height="36" rx="14" fill="#161B22"/>
-    <rect x="1" y="22" width="584" height="15" fill="#161B22"/>
-    <line x1="1" y1="37" x2="585" y2="37" stroke="#30363D" stroke-width="1"/>
-    <text x="20" y="23" fill="#58A6FF" font-size="12.5" font-weight="600" class="mono">~/profile.yml</text>
-    <text x="565" y="23" text-anchor="end" fill="#8B949E" font-size="11" class="mono">YAML</text>
+    <rect x="1" y="1" width="584" height="226" rx="14" fill="#19191b" stroke="#ededed" stroke-opacity="0.08" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#ededed" font-size="15" font-weight="500" class="sans">Engineering focus</text>
+    <text x="560" y="34" text-anchor="end" fill="#85858b" font-size="12" class="mono">profile.yml</text>
+    <line x1="24" y1="48" x2="560" y2="48" stroke="#ededed" stroke-opacity="0.08"/>
 
-    <text x="22" y="64" fill="#7EE787" font-size="13" class="mono">focus:</text>
-    <text x="38" y="86" fill="#C9D1D9" font-size="13" class="sans">⚡ Fast, responsive web UIs with <tspan fill="#58A6FF" font-weight="600">React &amp; Vite</tspan></text>
-    <text x="38" y="108" fill="#C9D1D9" font-size="13" class="sans">📱 Cross-platform mobile apps with <tspan fill="#58A6FF" font-weight="600">React Native &amp; Expo</tspan></text>
-    <text x="38" y="130" fill="#C9D1D9" font-size="13" class="sans">🛠️ Scalable REST APIs with <tspan fill="#7EE787" font-weight="600">Node.js, Express &amp; MongoDB</tspan></text>
+    <text x="24" y="76" fill="#a1a1a6" font-size="13.5" class="sans">Frontend interfaces with <tspan fill="#ededed">React and Vite</tspan></text>
+    <text x="24" y="102" fill="#a1a1a6" font-size="13.5" class="sans">Cross-platform mobile apps with <tspan fill="#ededed">React Native and Expo</tspan></text>
+    <text x="24" y="128" fill="#a1a1a6" font-size="13.5" class="sans">Backend REST APIs with <tspan fill="#ededed">Node.js, Express and MongoDB</tspan></text>
 
-    <line x1="22" y1="150" x2="564" y2="150" stroke="#21262D" stroke-width="1"/>
+    <line x1="24" y1="148" x2="560" y2="148" stroke="#ededed" stroke-opacity="0.08"/>
 
-    <text x="22" y="174" fill="#D2A8FF" font-size="13" class="mono">currently_shipping:</text>
-    <text x="38" y="196" fill="#C9D1D9" font-size="13" class="sans">• <tspan fill="#F0F6FC" font-weight="600">Threadit</tspan> — anonymous social feed &amp; image communities</text>
-    <text x="38" y="218" fill="#C9D1D9" font-size="13" class="sans">• <tspan fill="#F0F6FC" font-weight="600">TaskFlow</tspan> — mobile-first notes &amp; task manager (RN + TS)</text>
+    <text x="24" y="176" fill="#85858b" font-size="12" class="mono">Currently building</text>
+    <text x="24" y="200" fill="#ededed" font-size="13.5" class="sans">Threadit (anonymous social platform) &amp; TaskFlow (mobile task manager)</text>
   </g>
 
-  <!-- Right Card: Music & Side Quests -->
-  <g transform="translate(600, 0)">
-    <rect x="1" y="1" width="398" height="243" rx="14" fill="#0D1117" stroke="#30363D" stroke-width="1.5"/>
-    <rect x="1" y="1" width="398" height="36" rx="14" fill="#161B22"/>
-    <rect x="1" y="22" width="398" height="15" fill="#161B22"/>
-    <line x1="1" y1="37" x2="399" y2="37" stroke="#30363D" stroke-width="1"/>
-    <text x="20" y="23" fill="#D2A8FF" font-size="12.5" font-weight="600" class="mono">♫ off_duty.json</text>
+  <!-- Right Card: Off-Duty -->
+  <g transform="translate(604, 0)">
+    <rect x="1" y="1" width="394" height="226" rx="14" fill="#19191b" stroke="#ededed" stroke-opacity="0.08" stroke-width="1.2"/>
+    <text x="24" y="34" fill="#ededed" font-size="15" font-weight="500" class="sans">Off-duty</text>
+    <text x="370" y="34" text-anchor="end" fill="#85858b" font-size="12" class="mono">studio</text>
+    <line x1="24" y1="48" x2="370" y2="48" stroke="#ededed" stroke-opacity="0.08"/>
 
-    <!-- Equalizer Bars -->
-    <g transform="translate(344, 10)">
-      <rect x="0" y="2" width="4" height="16" rx="2" fill="#10B981" class="eq1"/>
-      <rect x="7" y="2" width="4" height="16" rx="2" fill="#58A6FF" class="eq2"/>
-      <rect x="14" y="2" width="4" height="16" rx="2" fill="#8B5CF6" class="eq3"/>
-      <rect x="21" y="2" width="4" height="16" rx="2" fill="#EC4899" class="eq4"/>
+    <!-- Live Stage Note (Muted raised surface + Studio Amber accent bar) -->
+    <rect x="24" y="64" width="346" height="56" rx="10" fill="#232325" stroke="#ededed" stroke-opacity="0.08"/>
+    <rect x="24" y="76" width="3" height="32" rx="1.5" fill="#E5A93C"/>
+    <text x="40" y="86" fill="#85858b" font-size="11.5" class="mono">Live performance</text>
+    <text x="40" y="106" fill="#ededed" font-size="13.5" class="sans">Played live with my band at a BWF Tour event</text>
+
+    <!-- Keycaps Row 1 -->
+    <g transform="translate(24, 136)">
+      <rect x="0" y="0" width="108" height="28" rx="6" fill="#232325" stroke="#ededed" stroke-opacity="0.08"/>
+      <text x="54" y="18" text-anchor="middle" fill="#a1a1a6" font-size="12" class="mono">Piano</text>
+
+      <rect x="118" y="0" width="108" height="28" rx="6" fill="#232325" stroke="#ededed" stroke-opacity="0.08"/>
+      <text x="172" y="18" text-anchor="middle" fill="#a1a1a6" font-size="12" class="mono">Guitar</text>
+
+      <rect x="236" y="0" width="110" height="28" rx="6" fill="#232325" stroke="#ededed" stroke-opacity="0.08"/>
+      <text x="291" y="18" text-anchor="middle" fill="#a1a1a6" font-size="12" class="mono">Drums</text>
     </g>
 
-    <!-- Now Playing / Fun Fact Highlight -->
-    <rect x="18" y="52" width="362" height="58" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-    <text x="32" y="74" fill="#8B949E" font-size="11" class="mono">HIGHLIGHT // LIVE STAGE</text>
-    <text x="32" y="96" fill="#F0F6FC" font-size="13.5" font-weight="600" class="sans">🎸 Played live with my band at a BWF Tour event</text>
+    <!-- Keycaps Row 2 -->
+    <g transform="translate(24, 174)">
+      <rect x="0" y="0" width="168" height="28" rx="6" fill="#232325" stroke="#ededed" stroke-opacity="0.08"/>
+      <text x="84" y="18" text-anchor="middle" fill="#a1a1a6" font-size="12" class="mono">PUBG</text>
 
-    <!-- Pills Grid -->
-    <g transform="translate(18, 126)">
-      <rect x="0" y="0" width="114" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="57" y="20.5" text-anchor="middle" fill="#C9D1D9" font-size="12.5" class="sans">🎹 Piano</text>
-
-      <rect x="124" y="0" width="114" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="181" y="20.5" text-anchor="middle" fill="#C9D1D9" font-size="12.5" class="sans">🎸 Guitar</text>
-
-      <rect x="248" y="0" width="114" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="305" y="20.5" text-anchor="middle" fill="#C9D1D9" font-size="12.5" class="sans">🥁 Drums</text>
+      <rect x="178" y="0" width="168" height="28" rx="6" fill="#232325" stroke="#ededed" stroke-opacity="0.08"/>
+      <text x="262" y="18" text-anchor="middle" fill="#a1a1a6" font-size="12" class="mono">Photo &amp; video edit</text>
     </g>
-
-    <g transform="translate(18, 168)">
-      <rect x="0" y="0" width="175" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="87.5" y="20.5" text-anchor="middle" fill="#C9D1D9" font-size="12.5" class="sans">🎮 PUBG Squads</text>
-
-      <rect x="187" y="0" width="175" height="32" rx="8" fill="#161B22" stroke="#30363D" stroke-width="1"/>
-      <text x="274.5" y="20.5" text-anchor="middle" fill="#C9D1D9" font-size="12.5" class="sans">🎬 Photo/Video Edit</text>
-    </g>
-
-    <text x="20" y="225" fill="#8B949E" font-size="11.5" class="mono">status: "Always down to jam or ship something cool"</text>
   </g>
 </svg>

@@ -24,27 +24,27 @@ function formatEvent(ev) {
     case "PushEvent": {
       const count = ev.payload?.size ?? ev.payload?.commits?.length ?? 1;
       const branch = (ev.payload?.ref || "").replace("refs/heads/", "");
-      return `🔨 Pushed ${count} commit${count === 1 ? "" : "s"} to \`${branch || "main"}\` in ${repoLink}`;
+      return `Pushed ${count} commit${count === 1 ? "" : "s"} to \`${branch || "main"}\` in ${repoLink}`;
     }
     case "CreateEvent": {
       const refType = ev.payload?.ref_type || "repository";
       const ref = ev.payload?.ref ? ` \`${ev.payload.ref}\`` : "";
-      return `🌱 Created ${refType}${ref} in ${repoLink}`;
+      return `Created ${refType}${ref} in ${repoLink}`;
     }
     case "PullRequestEvent": {
       const action = ev.payload?.action || "updated";
       const num = ev.payload?.pull_request?.number;
-      return `🔀 ${action[0].toUpperCase() + action.slice(1)} PR #${num} in ${repoLink}`;
+      return `${action[0].toUpperCase() + action.slice(1)} PR #${num} in ${repoLink}`;
     }
     case "IssuesEvent": {
       const action = ev.payload?.action || "updated";
       const num = ev.payload?.issue?.number;
-      return `🐛 ${action[0].toUpperCase() + action.slice(1)} issue #${num} in ${repoLink}`;
+      return `${action[0].toUpperCase() + action.slice(1)} issue #${num} in ${repoLink}`;
     }
     case "WatchEvent":
-      return `⭐ Starred ${repoLink}`;
+      return `Starred ${repoLink}`;
     case "ForkEvent":
-      return `🍴 Forked ${repoLink}`;
+      return `Forked ${repoLink}`;
     default:
       return null;
   }
@@ -76,8 +76,8 @@ async function main() {
   const timestamp = new Date().toISOString().slice(0, 16).replace("T", " ") + " UTC";
   const block =
     lines.length > 0
-      ? `${START_MARKER}\n${lines.join("\n")}\n\n<sub>⏱️ Last synced: ${timestamp}</sub>\n${END_MARKER}`
-      : `${START_MARKER}\n- 🚀 Building new projects & shipping code.\n\n<sub>⏱️ Last synced: ${timestamp}</sub>\n${END_MARKER}`;
+      ? `${START_MARKER}\n${lines.join("\n")}\n\n<sub>Last synced: ${timestamp}</sub>\n${END_MARKER}`
+      : `${START_MARKER}\n- Building Threadit and TaskFlow.\n\n<sub>Last synced: ${timestamp}</sub>\n${END_MARKER}`;
 
   const readme = fs.readFileSync(readmePath, "utf8");
   const startIdx = readme.indexOf(START_MARKER);

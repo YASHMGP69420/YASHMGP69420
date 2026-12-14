@@ -65,7 +65,7 @@ async function main() {
   const seen = new Set();
 
   for (const ev of events) {
-    if (lines.length >= 5) break;
+    if (lines.length >= 3) break;
     const formatted = formatEvent(ev);
     if (formatted && !seen.has(formatted)) {
       seen.add(formatted);
